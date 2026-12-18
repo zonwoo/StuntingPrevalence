@@ -1,0 +1,4 @@
+origin,n_test,n_train,T_inner,phi,b2_status,prop_clipped
+2010,115,369,2007,0.8,1_optimizer_tolerance_locked,0.0002
+2015,110,551,2011,0.8,1_optimizer_tolerance_locked,0.0000
+2020,57,730,2014,0.8,1_optimizer_tolerance_locked,0.0000

@@ -1,0 +1,6 @@
+candidate,supported_H4,max_p_holm,dMAE_B_vs_B0
+SVR_default,False,0.2202,-0.9672
+SVR_random,False,0.1592,-1.0395
+SVR_tpe,False,0.2202,-0.9889
+SVR_pso,False,0.2202,-0.9853
+GBDT,True,0.0154,-1.139

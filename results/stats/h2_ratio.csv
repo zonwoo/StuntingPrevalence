@@ -1,0 +1,2 @@
+stat,diff,lo95,hi95,ratio_h<=2,ratio_h>=5,supported
+ratio_h>=5 - ratio_h<=2,-0.8044,-1.4515,-0.3566,1.6208,0.8165,True

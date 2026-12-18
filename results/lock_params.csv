@@ -1,0 +1,46 @@
+origin,metric,value
+2010,T_inner,2007
+2010,inner_train_ml(>=50?),275
+2010,inner_val_countries(>=20?),67
+2010,ml_train_rows(k>=2),369
+2010,test_pairs,115
+2010,pass_inner_train,ya
+2010,pass_inner_val,ya
+2010,h3_subset_countries,36
+2010,pass_h3(>=30),ya
+2015,T_inner,2011
+2015,inner_train_ml(>=50?),403
+2015,inner_val_countries(>=20?),98
+2015,ml_train_rows(k>=2),551
+2015,test_pairs,110
+2015,pass_inner_train,ya
+2015,pass_inner_val,ya
+2015,h3_subset_countries,26
+2015,pass_h3(>=30),TIDAK
+2020,T_inner,2014
+2020,inner_train_ml(>=50?),519
+2020,inner_val_countries(>=20?),103
+2020,ml_train_rows(k>=2),730
+2020,test_pairs,57
+2020,pass_inner_train,ya
+2020,pass_inner_val,ya
+2020,h3_subset_countries,3
+2020,pass_h3(>=30),TIDAK
+POOLED,h2_<=2_unique_countries,40
+POOLED,h2_<=2_pass(>=30),ya
+POOLED,h2_3-4_unique_countries,52
+POOLED,h2_3-4_pass(>=30),ya
+POOLED,h2_>=5_unique_countries,92
+POOLED,h2_>=5_pass(>=30),ya
+POOLED,test_pairs_total,282
+POOLED,h3_unique_countries,45
+LOCKED,delta_pp,0.25
+LOCKED,B_evaluations,60
+LOCKED,search_svr,"C,gamma,epsilon log-uniform (batas ASUMSI)"
+LOCKED,search_gbdt,"3D: learning_rate,max_depth,min_samples_leaf"
+LOCKED,phi_grid,0;0.5;0.7;0.8;0.9;1
+LOCKED,tau0_years,3
+LOCKED,test_families,H4 Holm-20; H5 union; H1/H2/H3/H6 single
+LOCKED,seeds,10
+LOCKED,bootstrap_reps,2000
+LOCKED,permutations,10000
